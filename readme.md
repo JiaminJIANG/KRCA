@@ -4,7 +4,7 @@ Official repository for the paper:
 
 **Paper Title**
 
-> This repository will host the sanitized implementation of our system after the company's internal open-source review and approval process is complete.
+> *KRCA*: An Efficient Root Cause Analysis System in Hyper-Scale Microservice Systems via Agentic Al
 
 ## Overview
 
